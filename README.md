@@ -7,7 +7,7 @@ A fan-made English translation using LLMs for the Nintendo Switch release of *Th
 The patch is a **LayeredFS mod**. It doesn't change your game files. Your custom firmware or emulator loads the translated files from the `romfs` folder in place of the originals while the game runs. To uninstall it, remove or disable the mod.
 
 ## What's included
-
+```
 phamkvEnglishPatch/
 └── romfs/
     ├── config_*      # menus and settings
@@ -16,7 +16,7 @@ phamkvEnglishPatch/
     ├── scenario_*    # story script
     └── script_*      # game scripts
 └── GameControls
-
+```
 **Why does some of the menu text look small or squished?**
 Most of the menu text isn't real text. It's drawn straight into the game's images, and each one has a fixed size. Japanese packs a whole word into two or three characters, but English needs a lot more room. Wherever the English didn't fit, I had to reduce the font size. That was the trade-off for keeping the whole text inside the original box and keeping the original colours, outlines and shadows.
 
@@ -55,7 +55,7 @@ Uma tradução feita por fãs, em inglês e português, usando LLMs, para a vers
 O patch é um **mod LayeredFS**. Ele não altera os arquivos do seu jogo. Enquanto o jogo roda, o seu custom firmware ou emulador carrega os arquivos traduzidos da pasta `romfs` no lugar dos originais. Para desinstalar, é só remover ou desativar o mod.
 
 ## O que está incluído
-
+```
 phamkvPortuguesePatch/
 └── romfs/
     ├── config_*      # menus e configurações
@@ -64,7 +64,7 @@ phamkvPortuguesePatch/
     ├── scenario_*    # roteiro da história
     └── script_*      # scripts do jogo
 └── GameControls
-
+```
 **Por que alguns textos do menu parecem pequenos ou espremidos?**
 A maior parte do texto dos menus não é texto de verdade. Ele é desenhado direto nas imagens do jogo, e cada imagem tem um tamanho fixo. O japonês escreve uma palavra inteira em dois ou três caracteres, mas o português precisa de muito mais espaço. Onde a tradução não cabia, tive que diminuir o tamanho da fonte. Foi o preço para manter o texto inteiro dentro da caixa original, com as cores, contornos e sombras originais.
 
